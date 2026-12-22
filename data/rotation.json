@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "benchmark": "NIFTY 500",
-  "trading_days_of_history": 181,
+  "trading_days_of_history": 182,
   "sectors": [
+    {
+      "name": "NIFTY Pharma",
+      "quadrant": "Leading",
+      "rs_ratio": 103.98,
+      "rs_momentum": 100.31,
+      "rotation_score": 4.292,
+      "strength_pct": 11.21,
+      "momentum": 0.62,
+      "rank": 1,
+      "rank_4wk_change": 22
+    },
     {
       "name": "NIFTY India Defence",
       "quadrant": "Leading",
-      "rs_ratio": 102.81,
-      "rs_momentum": 101.19,
-      "rotation_score": 4.005,
-      "strength_pct": 11.02,
-      "momentum": 1.74,
-      "rank": 1,
-      "rank_4wk_change": 37
-    },
-    {
-      "name": "NIFTY Capital Markets",
-      "quadrant": "Leading",
-      "rs_ratio": 102.62,
-      "rs_momentum": 101.28,
-      "rotation_score": 3.896,
-      "strength_pct": 7.32,
-      "momentum": -0.29,
+      "rs_ratio": 103.06,
+      "rs_momentum": 101.17,
+      "rotation_score": 4.226,
+      "strength_pct": 12.52,
+      "momentum": -0.02,
       "rank": 2,
-      "rank_4wk_change": 40
+      "rank_4wk_change": 38
     },
     {
       "name": "NIFTY Healthcare Index",
-      "quadrant": "Turning Down",
-      "rs_ratio": 103.2,
-      "rs_momentum": 99.77,
-      "rotation_score": 2.965,
-      "strength_pct": 8.91,
-      "momentum": -1.21,
+      "quadrant": "Leading",
+      "rs_ratio": 103.85,
+      "rs_momentum": 100.23,
+      "rotation_score": 4.084,
+      "strength_pct": 9.85,
+      "momentum": 0.46,
       "rank": 3,
-      "rank_4wk_change": 12
+      "rank_4wk_change": 7
     },
     {
-      "name": "NIFTY Pharma",
-      "quadrant": "Turning Down",
-      "rs_ratio": 103.19,
-      "rs_momentum": 99.69,
-      "rotation_score": 2.88,
-      "strength_pct": 10.01,
-      "momentum": -1.27,
+      "name": "NIFTY Midsmall Healthcare",
+      "quadrant": "Leading",
+      "rs_ratio": 103.5,
+      "rs_momentum": 100.5,
+      "rotation_score": 3.995,
+      "strength_pct": 9.55,
+      "momentum": 0.84,
       "rank": 4,
-      "rank_4wk_change": 25
+      "rank_4wk_change": 9
     },
     {
       "name": "NIFTY Hospitals",
@@ -56,7 +56,18 @@
       "strength_pct": 4.71,
       "momentum": -1.17,
       "rank": 5,
-      "rank_4wk_change": -1
+      "rank_4wk_change": -4
+    },
+    {
+      "name": "NIFTY CPSE",
+      "quadrant": "Leading",
+      "rs_ratio": 101.39,
+      "rs_momentum": 101.13,
+      "rotation_score": 2.518,
+      "strength_pct": 1.89,
+      "momentum": 0.26,
+      "rank": 6,
+      "rank_4wk_change": 31
     },
     {
       "name": "NIFTY Construction",
@@ -66,30 +77,19 @@
       "rotation_score": 2.253,
       "strength_pct": -2.44,
       "momentum": 0.09,
-      "rank": 6,
-      "rank_4wk_change": 34
-    },
-    {
-      "name": "NIFTY Midsmall Healthcare",
-      "quadrant": "Turning Down",
-      "rs_ratio": 102.5,
-      "rs_momentum": 99.66,
-      "rotation_score": 2.153,
-      "strength_pct": 8.44,
-      "momentum": -0.92,
       "rank": 7,
-      "rank_4wk_change": 14
+      "rank_4wk_change": 36
     },
     {
       "name": "NIFTY PSE",
       "quadrant": "Leading",
-      "rs_ratio": 100.91,
-      "rs_momentum": 100.94,
-      "rotation_score": 1.848,
-      "strength_pct": 0.33,
-      "momentum": 0.53,
+      "rs_ratio": 101.28,
+      "rs_momentum": 100.93,
+      "rotation_score": 2.213,
+      "strength_pct": 2.25,
+      "momentum": -0.01,
       "rank": 8,
-      "rank_4wk_change": 24
+      "rank_4wk_change": 33
     },
     {
       "name": "NIFTY Capital Goods",
@@ -100,29 +100,7 @@
       "strength_pct": 1.41,
       "momentum": 0.56,
       "rank": 9,
-      "rank_4wk_change": 32
-    },
-    {
-      "name": "NIFTY India Internet",
-      "quadrant": "Turning Down",
-      "rs_ratio": 101.92,
-      "rs_momentum": 99.75,
-      "rotation_score": 1.665,
-      "strength_pct": 6.53,
-      "momentum": -0.44,
-      "rank": 10,
-      "rank_4wk_change": 34
-    },
-    {
-      "name": "NIFTY CPSE",
-      "quadrant": "Leading",
-      "rs_ratio": 100.71,
-      "rs_momentum": 100.87,
-      "rotation_score": 1.577,
-      "strength_pct": 0.08,
-      "momentum": 0.65,
-      "rank": 11,
-      "rank_4wk_change": 24
+      "rank_4wk_change": 35
     },
     {
       "name": "NIFTY Retail",
@@ -132,19 +110,19 @@
       "rotation_score": 1.44,
       "strength_pct": 3.28,
       "momentum": -0.09,
-      "rank": 12,
-      "rank_4wk_change": 18
+      "rank": 10,
+      "rank_4wk_change": 22
     },
     {
-      "name": "NIFTY Midsmall IT & Telecom",
-      "quadrant": "Leading",
-      "rs_ratio": 100.95,
-      "rs_momentum": 100.13,
-      "rotation_score": 1.087,
-      "strength_pct": 1.88,
-      "momentum": 0.46,
-      "rank": 13,
-      "rank_4wk_change": 14
+      "name": "NIFTY Capital Markets",
+      "quadrant": "Turning Down",
+      "rs_ratio": 101.48,
+      "rs_momentum": 99.92,
+      "rotation_score": 1.396,
+      "strength_pct": 6.62,
+      "momentum": -1.36,
+      "rank": 11,
+      "rank_4wk_change": 27
     },
     {
       "name": "NIFTY Consumer Services",
@@ -154,74 +132,107 @@
       "rotation_score": 1.086,
       "strength_pct": 3.21,
       "momentum": -0.12,
-      "rank": 14,
-      "rank_4wk_change": 11
+      "rank": 12,
+      "rank_4wk_change": 16
+    },
+    {
+      "name": "NIFTY Consumer Durables",
+      "quadrant": "Leading",
+      "rs_ratio": 100.39,
+      "rs_momentum": 100.45,
+      "rotation_score": 0.844,
+      "strength_pct": -2.31,
+      "momentum": 0.74,
+      "rank": 13,
+      "rank_4wk_change": -8
     },
     {
       "name": "NIFTY India Manufacturing",
-      "quadrant": "Turning Down",
-      "rs_ratio": 100.62,
-      "rs_momentum": 99.97,
-      "rotation_score": 0.59,
-      "strength_pct": 0.34,
-      "momentum": -0.12,
-      "rank": 15,
-      "rank_4wk_change": 7
+      "quadrant": "Leading",
+      "rs_ratio": 100.73,
+      "rs_momentum": 100.07,
+      "rotation_score": 0.805,
+      "strength_pct": 1.45,
+      "momentum": 0.1,
+      "rank": 14,
+      "rank_4wk_change": 17
     },
     {
-      "name": "NIFTY Energy",
+      "name": "NIFTY Midsmall IT & Telecom",
+      "quadrant": "Leading",
+      "rs_ratio": 100.68,
+      "rs_momentum": 100.05,
+      "rotation_score": 0.725,
+      "strength_pct": 0.79,
+      "momentum": -0.09,
+      "rank": 15,
+      "rank_4wk_change": -11
+    },
+    {
+      "name": "NIFTY India Railways PSU",
       "quadrant": "Turning Up",
-      "rs_ratio": 99.67,
-      "rs_momentum": 100.64,
-      "rotation_score": 0.307,
-      "strength_pct": -2.71,
-      "momentum": 0.1,
+      "rs_ratio": 99.97,
+      "rs_momentum": 100.76,
+      "rotation_score": 0.724,
+      "strength_pct": -2.89,
+      "momentum": 0.28,
       "rank": 16,
+      "rank_4wk_change": 29
+    },
+    {
+      "name": "NIFTY Oil & Gas",
+      "quadrant": "Turning Up",
+      "rs_ratio": 99.53,
+      "rs_momentum": 101.14,
+      "rotation_score": 0.665,
+      "strength_pct": -3.08,
+      "momentum": 0.3,
+      "rank": 17,
       "rank_4wk_change": 18
     },
     {
       "name": "NIFTY REITS & Realty",
       "quadrant": "Leading",
-      "rs_ratio": 100.24,
-      "rs_momentum": 100.01,
-      "rotation_score": 0.245,
-      "strength_pct": -0.42,
-      "momentum": 0.94,
-      "rank": 17,
-      "rank_4wk_change": -1
-    },
-    {
-      "name": "NIFTY FMCG",
-      "quadrant": "Turning Up",
-      "rs_ratio": 99.94,
-      "rs_momentum": 100.24,
-      "rotation_score": 0.178,
-      "strength_pct": 0.04,
-      "momentum": -0.47,
+      "rs_ratio": 100.35,
+      "rs_momentum": 100.08,
+      "rotation_score": 0.433,
+      "strength_pct": -0.82,
+      "momentum": 0.07,
       "rank": 18,
-      "rank_4wk_change": -6
+      "rank_4wk_change": -11
     },
     {
-      "name": "NIFTY India Digital",
-      "quadrant": "Leading",
-      "rs_ratio": 100.06,
-      "rs_momentum": 100.09,
-      "rotation_score": 0.148,
-      "strength_pct": 3.47,
-      "momentum": 0.63,
+      "name": "NIFTY Energy",
+      "quadrant": "Turning Up",
+      "rs_ratio": 99.83,
+      "rs_momentum": 100.46,
+      "rotation_score": 0.291,
+      "strength_pct": -1.43,
+      "momentum": -0.18,
       "rank": 19,
-      "rank_4wk_change": 24
+      "rank_4wk_change": 23
     },
     {
       "name": "NIFTY Auto",
       "quadrant": "Turning Down",
-      "rs_ratio": 100.44,
-      "rs_momentum": 99.55,
-      "rotation_score": -0.013,
-      "strength_pct": -1.89,
+      "rs_ratio": 100.45,
+      "rs_momentum": 99.82,
+      "rotation_score": 0.266,
+      "strength_pct": -1.33,
       "momentum": 0.27,
       "rank": 20,
-      "rank_4wk_change": -14
+      "rank_4wk_change": -17
+    },
+    {
+      "name": "NIFTY IT",
+      "quadrant": "Turning Up",
+      "rs_ratio": 99.09,
+      "rs_momentum": 101.01,
+      "rotation_score": 0.095,
+      "strength_pct": 2.89,
+      "momentum": 0.79,
+      "rank": 21,
+      "rank_4wk_change": -13
     },
     {
       "name": "NIFTY Insurance",
@@ -231,63 +242,63 @@
       "rotation_score": -0.016,
       "strength_pct": -1.13,
       "momentum": -0.03,
-      "rank": 21,
-      "rank_4wk_change": -10
+      "rank": 22,
+      "rank_4wk_change": -11
+    },
+    {
+      "name": "NIFTY India Digital",
+      "quadrant": "Turning Up",
+      "rs_ratio": 99.87,
+      "rs_momentum": 100.1,
+      "rotation_score": -0.03,
+      "strength_pct": 2.3,
+      "momentum": 0.01,
+      "rank": 23,
+      "rank_4wk_change": -1
+    },
+    {
+      "name": "NIFTY FMCG",
+      "quadrant": "Lagging",
+      "rs_ratio": 99.94,
+      "rs_momentum": 99.96,
+      "rotation_score": -0.104,
+      "strength_pct": -0.04,
+      "momentum": -0.28,
+      "rank": 24,
+      "rank_4wk_change": -15
     },
     {
       "name": "NIFTY Infrastructure",
       "quadrant": "Turning Up",
-      "rs_ratio": 99.66,
-      "rs_momentum": 100.32,
-      "rotation_score": -0.028,
-      "strength_pct": -4.34,
+      "rs_ratio": 99.69,
+      "rs_momentum": 100.19,
+      "rotation_score": -0.115,
+      "strength_pct": -3.32,
+      "momentum": -0.12,
+      "rank": 25,
+      "rank_4wk_change": 4
+    },
+    {
+      "name": "NIFTY Services Sector",
+      "quadrant": "Turning Up",
+      "rs_ratio": 99.78,
+      "rs_momentum": 100.1,
+      "rotation_score": -0.122,
+      "strength_pct": 1.04,
       "momentum": 0.18,
-      "rank": 22,
-      "rank_4wk_change": -5
+      "rank": 26,
+      "rank_4wk_change": -6
     },
     {
       "name": "NIFTY Financial Services",
       "quadrant": "Lagging",
-      "rs_ratio": 99.96,
-      "rs_momentum": 99.91,
-      "rotation_score": -0.128,
-      "strength_pct": -1.49,
-      "momentum": 0.03,
-      "rank": 23,
-      "rank_4wk_change": -18
-    },
-    {
-      "name": "NIFTY Midsmall Financial Services",
-      "quadrant": "Turning Up",
-      "rs_ratio": 99.71,
-      "rs_momentum": 100.15,
-      "rotation_score": -0.14,
-      "strength_pct": -1.13,
-      "momentum": -0.54,
-      "rank": 24,
-      "rank_4wk_change": -10
-    },
-    {
-      "name": "NIFTY India Railways PSU",
-      "quadrant": "Turning Up",
-      "rs_ratio": 99.3,
-      "rs_momentum": 100.47,
-      "rotation_score": -0.23,
-      "strength_pct": -4.99,
-      "momentum": 0.12,
-      "rank": 25,
-      "rank_4wk_change": 14
-    },
-    {
-      "name": "NIFTY Transportation & Logistics",
-      "quadrant": "Turning Down",
-      "rs_ratio": 100.49,
-      "rs_momentum": 99.28,
-      "rotation_score": -0.234,
-      "strength_pct": -0.69,
-      "momentum": -0.05,
-      "rank": 26,
-      "rank_4wk_change": -16
+      "rs_ratio": 99.84,
+      "rs_momentum": 99.88,
+      "rotation_score": -0.275,
+      "strength_pct": 0.35,
+      "momentum": -0.03,
+      "rank": 27,
+      "rank_4wk_change": -6
     },
     {
       "name": "NIFTY NBFC",
@@ -297,51 +308,51 @@
       "rotation_score": -0.288,
       "strength_pct": -6.57,
       "momentum": -0.4,
-      "rank": 27,
-      "rank_4wk_change": 10
-    },
-    {
-      "name": "NIFTY Oil & Gas",
-      "quadrant": "Turning Up",
-      "rs_ratio": 98.87,
-      "rs_momentum": 100.84,
-      "rotation_score": -0.289,
-      "strength_pct": -5.05,
-      "momentum": 0.34,
       "rank": 28,
-      "rank_4wk_change": -4
+      "rank_4wk_change": 6
     },
     {
-      "name": "NIFTY EV & New Age Automotive",
-      "quadrant": "Turning Down",
-      "rs_ratio": 100.2,
-      "rs_momentum": 99.47,
-      "rotation_score": -0.333,
-      "strength_pct": -0.33,
-      "momentum": 0.13,
-      "rank": 29,
-      "rank_4wk_change": -20
-    },
-    {
-      "name": "NIFTY Services Sector",
+      "name": "NIFTY Private Bank",
       "quadrant": "Lagging",
-      "rs_ratio": 99.7,
-      "rs_momentum": 99.91,
-      "rotation_score": -0.386,
-      "strength_pct": 0.47,
-      "momentum": 0.53,
-      "rank": 30,
+      "rs_ratio": 99.94,
+      "rs_momentum": 99.77,
+      "rotation_score": -0.295,
+      "strength_pct": 1.83,
+      "momentum": 0.2,
+      "rank": 29,
       "rank_4wk_change": -12
     },
     {
-      "name": "NIFTY India Tourism",
+      "name": "NIFTY India Internet",
+      "quadrant": "Turning Down",
+      "rs_ratio": 100.75,
+      "rs_momentum": 98.91,
+      "rotation_score": -0.339,
+      "strength_pct": 5.25,
+      "momentum": -0.84,
+      "rank": 30,
+      "rank_4wk_change": 3
+    },
+    {
+      "name": "NIFTY Bank",
       "quadrant": "Lagging",
-      "rs_ratio": 99.84,
-      "rs_momentum": 99.71,
-      "rotation_score": -0.45,
-      "strength_pct": -1.4,
-      "momentum": 0.17,
+      "rs_ratio": 99.65,
+      "rs_momentum": 99.97,
+      "rotation_score": -0.381,
+      "strength_pct": 0.25,
+      "momentum": 0.37,
       "rank": 31,
+      "rank_4wk_change": -16
+    },
+    {
+      "name": "NIFTY Transportation & Logistics",
+      "quadrant": "Turning Down",
+      "rs_ratio": 100.24,
+      "rs_momentum": 99.36,
+      "rotation_score": -0.402,
+      "strength_pct": -0.48,
+      "momentum": 0.07,
+      "rank": 32,
       "rank_4wk_change": -18
     },
     {
@@ -352,63 +363,52 @@
       "rotation_score": -0.508,
       "strength_pct": -6.25,
       "momentum": -0.14,
-      "rank": 32,
-      "rank_4wk_change": -4
-    },
-    {
-      "name": "NIFTY Private Bank",
-      "quadrant": "Lagging",
-      "rs_ratio": 99.87,
-      "rs_momentum": 99.57,
-      "rotation_score": -0.559,
-      "strength_pct": -0.97,
-      "momentum": 0.32,
       "rank": 33,
-      "rank_4wk_change": -30
+      "rank_4wk_change": 3
     },
     {
-      "name": "NIFTY Chemicals",
-      "quadrant": "Lagging",
-      "rs_ratio": 99.81,
-      "rs_momentum": 99.47,
-      "rotation_score": -0.718,
-      "strength_pct": 1.92,
-      "momentum": -0.24,
-      "rank": 34,
-      "rank_4wk_change": -11
-    },
-    {
-      "name": "NIFTY Consumer Durables",
-      "quadrant": "Lagging",
-      "rs_ratio": 99.57,
-      "rs_momentum": 99.72,
-      "rotation_score": -0.72,
-      "strength_pct": -2.03,
-      "momentum": -0.33,
-      "rank": 35,
-      "rank_4wk_change": -9
-    },
-    {
-      "name": "NIFTY MNC",
-      "quadrant": "Lagging",
-      "rs_ratio": 99.46,
-      "rs_momentum": 99.81,
-      "rotation_score": -0.732,
-      "strength_pct": -0.47,
-      "momentum": 0.17,
-      "rank": 36,
-      "rank_4wk_change": -16
-    },
-    {
-      "name": "NIFTY Media",
+      "name": "NIFTY Commodities",
       "quadrant": "Turning Up",
-      "rs_ratio": 98.71,
-      "rs_momentum": 100.31,
-      "rotation_score": -0.983,
-      "strength_pct": -7.64,
-      "momentum": 0.52,
+      "rs_ratio": 99.2,
+      "rs_momentum": 100.29,
+      "rotation_score": -0.512,
+      "strength_pct": -3.84,
+      "momentum": 0.24,
+      "rank": 34,
+      "rank_4wk_change": 12
+    },
+    {
+      "name": "NIFTY EV & New Age Automotive",
+      "quadrant": "Lagging",
+      "rs_ratio": 99.82,
+      "rs_momentum": 99.41,
+      "rotation_score": -0.772,
+      "strength_pct": -0.13,
+      "momentum": -0.06,
+      "rank": 35,
+      "rank_4wk_change": -23
+    },
+    {
+      "name": "NIFTY Realty",
+      "quadrant": "Lagging",
+      "rs_ratio": 99.25,
+      "rs_momentum": 99.95,
+      "rotation_score": -0.801,
+      "strength_pct": -1.85,
+      "momentum": 0.32,
+      "rank": 36,
+      "rank_4wk_change": -34
+    },
+    {
+      "name": "NIFTY Midsmall Financial Services",
+      "quadrant": "Lagging",
+      "rs_ratio": 99.4,
+      "rs_momentum": 99.76,
+      "rotation_score": -0.836,
+      "strength_pct": -1.06,
+      "momentum": -0.39,
       "rank": 37,
-      "rank_4wk_change": -1
+      "rank_4wk_change": -19
     },
     {
       "name": "NIFTY Commercial & Transport Services",
@@ -419,51 +419,29 @@
       "strength_pct": -2.99,
       "momentum": 0.37,
       "rank": 38,
-      "rank_4wk_change": -7
+      "rank_4wk_change": -11
     },
     {
-      "name": "NIFTY Bank",
-      "quadrant": "Lagging",
-      "rs_ratio": 99.35,
-      "rs_momentum": 99.6,
-      "rotation_score": -1.056,
-      "strength_pct": -2.67,
-      "momentum": -0.48,
+      "name": "NIFTY Metal",
+      "quadrant": "Turning Up",
+      "rs_ratio": 98.8,
+      "rs_momentum": 100.0,
+      "rotation_score": -1.194,
+      "strength_pct": -3.4,
+      "momentum": 0.36,
       "rank": 39,
-      "rank_4wk_change": -37
+      "rank_4wk_change": 9
     },
     {
-      "name": "NIFTY Commodities",
-      "quadrant": "Turning Up",
-      "rs_ratio": 98.82,
-      "rs_momentum": 100.05,
-      "rotation_score": -1.133,
-      "strength_pct": -6.15,
-      "momentum": -0.2,
-      "rank": 40,
-      "rank_4wk_change": -7
-    },
-    {
-      "name": "NIFTY IT",
-      "quadrant": "Turning Up",
-      "rs_ratio": 98.59,
-      "rs_momentum": 100.22,
-      "rotation_score": -1.188,
-      "strength_pct": 4.53,
-      "momentum": 1.49,
-      "rank": 41,
-      "rank_4wk_change": 5
-    },
-    {
-      "name": "NIFTY Realty",
+      "name": "NIFTY MNC",
       "quadrant": "Lagging",
-      "rs_ratio": 99.03,
-      "rs_momentum": 99.63,
-      "rotation_score": -1.333,
-      "strength_pct": -1.05,
-      "momentum": 1.23,
-      "rank": 42,
-      "rank_4wk_change": -34
+      "rs_ratio": 99.07,
+      "rs_momentum": 99.53,
+      "rotation_score": -1.405,
+      "strength_pct": -0.69,
+      "momentum": -0.28,
+      "rank": 40,
+      "rank_4wk_change": -16
     },
     {
       "name": "NIFTY Telecommunications",
@@ -473,8 +451,8 @@
       "rotation_score": -1.425,
       "strength_pct": -6.44,
       "momentum": 1.09,
-      "rank": 43,
-      "rank_4wk_change": 4
+      "rank": 41,
+      "rank_4wk_change": 6
     },
     {
       "name": "NIFTY Housing Finance",
@@ -484,19 +462,52 @@
       "rotation_score": -1.776,
       "strength_pct": -7.81,
       "momentum": -0.14,
-      "rank": 44,
-      "rank_4wk_change": -25
+      "rank": 42,
+      "rank_4wk_change": -17
     },
     {
-      "name": "NIFTY Metal",
+      "name": "NIFTY India Tourism",
       "quadrant": "Lagging",
-      "rs_ratio": 98.34,
-      "rs_momentum": 99.64,
-      "rotation_score": -2.011,
-      "strength_pct": -6.69,
-      "momentum": -0.56,
+      "rs_ratio": 98.69,
+      "rs_momentum": 98.88,
+      "rotation_score": -2.428,
+      "strength_pct": -2.2,
+      "momentum": -0.83,
+      "rank": 43,
+      "rank_4wk_change": -24
+    },
+    {
+      "name": "NIFTY PSU Bank",
+      "quadrant": "Lagging",
+      "rs_ratio": 97.47,
+      "rs_momentum": 99.87,
+      "rotation_score": -2.661,
+      "strength_pct": -4.14,
+      "momentum": 1.16,
+      "rank": 44,
+      "rank_4wk_change": -38
+    },
+    {
+      "name": "NIFTY Chemicals",
+      "quadrant": "Lagging",
+      "rs_ratio": 98.59,
+      "rs_momentum": 98.69,
+      "rotation_score": -2.72,
+      "strength_pct": 0.93,
+      "momentum": -0.78,
       "rank": 45,
-      "rank_4wk_change": 3
+      "rank_4wk_change": -19
+    },
+    {
+      "name": "NIFTY Cement",
+      "quadrant": "Lagging",
+      "rs_ratio": 96.63,
+      "rs_momentum": 99.77,
+      "rotation_score": -3.594,
+      "strength_pct": -9.95,
+      "momentum": 0.51,
+      "rank": 46,
+      "rank_4wk_change": -30
     },
     {
       "name": "NIFTY Small Finance Banks & Microfinance Institutions",
@@ -506,30 +517,19 @@
       "rotation_score": -3.701,
       "strength_pct": -11.29,
       "momentum": -0.7,
-      "rank": 46,
-      "rank_4wk_change": -1
-    },
-    {
-      "name": "NIFTY Cement",
-      "quadrant": "Lagging",
-      "rs_ratio": 96.24,
-      "rs_momentum": 99.27,
-      "rotation_score": -4.491,
-      "strength_pct": -10.56,
-      "momentum": -0.66,
       "rank": 47,
-      "rank_4wk_change": -40
+      "rank_4wk_change": -8
     },
     {
-      "name": "NIFTY PSU Bank",
+      "name": "NIFTY Media",
       "quadrant": "Lagging",
-      "rs_ratio": 96.72,
-      "rs_momentum": 98.7,
-      "rotation_score": -4.58,
-      "strength_pct": -7.27,
-      "momentum": -2.78,
+      "rs_ratio": 97.18,
+      "rs_momentum": 98.87,
+      "rotation_score": -3.957,
+      "strength_pct": -9.52,
+      "momentum": -1.44,
       "rank": 48,
-      "rank_4wk_change": -47
+      "rank_4wk_change": -18
     }
   ]
 }
